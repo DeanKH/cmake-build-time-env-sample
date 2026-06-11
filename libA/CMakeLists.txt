@@ -16,8 +16,8 @@ target_include_directories(libA
 )
 
 target_compile_definitions(libA
-    PUBLIC
-        "TARGET_IP_ADDRESS=\"localhost\""
+    PRIVATE
+        "TARGET_IP_ADDRESS=\"placeholder\""
 )
 
 include(GNUInstallDirs)
